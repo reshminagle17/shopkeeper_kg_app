@@ -1,0 +1,41 @@
+{
+  "products": {
+    "amul_toned_milk": {
+      "name": "Amul Toned Milk",
+      "category": "milk",
+      "brand": "amul",
+      "price": 55,
+      "in_stock": false,
+      "attributes": ["lactose_free", "veg"]
+    },
+    "nestle_toned_milk": {
+      "name": "Nestle Toned Milk",
+      "category": "milk",
+      "brand": "nestle",
+      "price": 50,
+      "in_stock": true,
+      "attributes": ["lactose_free", "veg"]
+    },
+    "mother_dairy_milk": {
+      "name": "Mother Dairy Milk",
+      "category": "milk",
+      "brand": "mother_dairy",
+      "price": 52,
+      "in_stock": true,
+      "attributes": ["veg"]
+    },
+    "soy_milk": {
+      "name": "Soy Milk",
+      "category": "plant_milk",
+      "brand": "sofit",
+      "price": 60,
+      "in_stock": true,
+      "attributes": ["lactose_free", "veg"]
+    }
+  },
+
+  "category_similarity": {
+    "milk": ["plant_milk"],
+    "plant_milk": ["milk"]
+  }
+}
